@@ -93,7 +93,7 @@ Saat pertama kali dibuka, Android akan meminta izin notifikasi.
 
 Pilih **Allow**.
 
-![Notification Permission](../../assets/images/01-notification.jpg)
+![Notification Permission](../../assets/images/01-setup/01-notification.jpg)
 
 ---
 
@@ -101,7 +101,7 @@ Pilih **Allow**.
 
 Setelah izin diberikan, Termux akan menampilkan terminal bawaan.
 
-![First Launch](../../assets/images/02-first-launch.jpg)
+![First Launch](../../assets/images/01-setup/02-first-launch.jpg)
 
 ---
 
@@ -132,7 +132,7 @@ Android akan meminta izin akses penyimpanan.
 
 Pilih **Allow**.
 
-![Storage Permission](../../assets/images/03-storage-permission.jpg)
+![Storage Permission](../../assets/images/01-setup/03-storage-permission.jpg)
 
 ---
 
@@ -173,7 +173,7 @@ Setelah seluruh langkah selesai:
 
 Pastikan tampilan terminal telah berubah.
 
-![Setup Complete](../../assets/images/04-ready.jpg)
+![Setup Complete](../../assets/images/01-setup/04-ready.jpg)
 
 Periksa konfigurasi font.
 
